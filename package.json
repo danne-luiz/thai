@@ -1,0 +1,13 @@
+{
+  "name": "daniele-thai-massage-site",
+  "version": "1.0.0",
+  "description": "Mini server per il deploy del sito statico",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
